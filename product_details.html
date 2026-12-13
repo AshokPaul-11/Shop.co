@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop.co | Product Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Product Details Page: all styles are scoped with the pdp- prefix -->
+  <main class="pdp-page">
+    <div class="pdp-promo">Sign up and get 20% off to your first order. <a href="#pdp-newsletter">Sign Up Now</a></div>
+
+    <header class="pdp-header">
+      <a class="pdp-logo" href="#">SHOP.CO</a>
+      <nav class="pdp-nav" aria-label="Main navigation">
+        <a href="#">Shop⌄</a><a href="#">On Sale</a><a href="#">New Arrivals</a><a href="#">Brands</a>
+      </nav>
+      <label class="pdp-search"><span>⌕</span><input type="search" placeholder="Search for products..." /></label>
+      <div class="pdp-header-icons"><button aria-label="Shopping cart">🛒</button><button aria-label="Account">♙</button></div>
+    </header>
+
+    <div class="pdp-breadcrumb"><a href="#">Home</a><span>›</span><a href="#">Shop</a><span>›</span><a href="#">Men</a><span>›</span><span>T-shirts</span></div>
+
+    <section class="pdp-product">
+      <div class="pdp-gallery">
+        <div class="pdp-thumbnails" aria-label="Product images">
+          <button class="pdp-thumb is-active" data-image="pic1.png" aria-label="Show product image 1"><img src="images/pic1.png" alt="Product thumbnail 1"></button>
+          <button class="pdp-thumb" data-image="pic2.png" aria-label="Show product image 2"><img src="images/pic2.png" alt="Product thumbnail 2"></button>
+          <button class="pdp-thumb" data-image="pic3.png" aria-label="Show product image 3"><img src="images/pic3.png" alt="Product thumbnail 3"></button>
+        </div>
+        <div class="pdp-main-image"><img id="pdp-main-product-image" src="images/pic1.png" alt="One Life graphic T-shirt"></div>
+      </div>
+
+      <div class="pdp-info">
+        <h1>ONE LIFE GRAPHIC T-SHIRT</h1>
+        <div class="pdp-rating"><span class="pdp-stars">★★★★★</span><span>4.5/5</span></div>
+        <div class="pdp-price"><strong>$260</strong><del>$300</del><span class="pdp-discount">-40%</span></div>
+        <p class="pdp-description">This graphic t-shirt which is perfect for any occasion. Crafted from a soft and breathable fabric, it offers superior comfort and style.</p>
+
+        <div class="pdp-option">
+          <p class="pdp-option-title">Select Colors</p>
+          <div class="pdp-colors">
+            <button class="pdp-color is-selected" style="--swatch:#514b35" data-color="Olive" aria-label="Olive"></button>
+            <button class="pdp-color" style="--swatch:#31554d" data-color="Green" aria-label="Green"></button>
+            <button class="pdp-color" style="--swatch:#30304f" data-color="Navy" aria-label="Navy"></button>
+          </div>
+        </div>
+
+        <div class="pdp-option">
+          <p class="pdp-option-title">Choose Size</p>
+          <div class="pdp-sizes">
+            <button class="pdp-size" data-size="Small">Small</button>
+            <button class="pdp-size" data-size="Medium">Medium</button>
+            <button class="pdp-size is-selected" data-size="Large">Large</button>
+            <button class="pdp-size" data-size="X-Large">X-Large</button>
+          </div>
+        </div>
+
+        <div class="pdp-buy-row">
+          <div class="pdp-quantity">
+            <button id="pdp-minus" aria-label="Decrease quantity">−</button>
+            <output id="pdp-quantity">1</output>
+            <button id="pdp-plus" aria-label="Increase quantity">+</button>
+          </div>
+          <button class="pdp-add-cart" id="pdp-add-cart">Add to Cart</button>
+        </div>
+        <p class="pdp-feedback" id="pdp-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="pdp-reviews-section" id="pdp-reviews">
+      <div class="pdp-tabs">
+        <a href="#pdp-details">Product Details</a>
+        <a class="is-active" href="#pdp-reviews">Rating &amp; Reviews</a>
+        <a href="#pdp-faq">FAQs</a>
+      </div>
+      <div class="pdp-reviews-heading">
+        <h2>All Reviews <span>(451)</span></h2>
+        <div class="pdp-review-actions">
+          <button class="pdp-filter-button" aria-label="Filter reviews">☷</button>
+          <select aria-label="Sort reviews"><option>Latest</option><option>Oldest</option><option>Highest Rating</option></select>
+          <button class="pdp-write-review">Write a Review</button>
+        </div>
+      </div>
+      <div class="pdp-review-grid">
+        <article class="pdp-review-card"><div class="pdp-review-top"><span class="pdp-stars">★★★★◐</span><span>•••</span></div><h3>Samantha D. <i>✓</i></h3><p>"I absolutely love this t-shirt! The design is unique and the fabric feels so comfortable. As a fellow designer, I appreciate the attention to detail. It's become my favorite go-to shirt."</p><time>Posted on August 14, 2023</time></article>
+        <article class="pdp-review-card"><div class="pdp-review-top"><span class="pdp-stars">★★★★</span><span>•••</span></div><h3>Alex M. <i>✓</i></h3><p>"The t-shirt exceeded my expectations! The colors are vibrant and the print quality is top-notch. Being a UI/UX designer myself, I'm quite picky about aesthetics, and this t-shirt definitely gets a thumbs up from me."</p><time>Posted on August 15, 2023</time></article>
+        <article class="pdp-review-card"><div class="pdp-review-top"><span class="pdp-stars">★★★◐</span><span>•••</span></div><h3>Ethan R. <i>✓</i></h3><p>"This t-shirt is a must-have for anyone who appreciates good design. The minimalistic yet stylish pattern caught my eye, and the fit is perfect. I can see the designer's touch in every aspect of this shirt."</p><time>Posted on August 16, 2023</time></article>
+        <article class="pdp-review-card"><div class="pdp-review-top"><span class="pdp-stars">★★★★</span><span>•••</span></div><h3>Olivia P. <i>✓</i></h3><p>"As a UI/UX enthusiast, I value simplicity and functionality. This t-shirt not only represents those principles but also feels great to wear. It's evident that the designer poured their creativity into making this shirt stand out."</p><time>Posted on August 17, 2023</time></article>
+        <article class="pdp-review-card"><div class="pdp-review-top"><span class="pdp-stars">★★★★</span><span>•••</span></div><h3>Liam K. <i>✓</i></h3><p>"This t-shirt is a fusion of comfort and creativity. The fabric is soft, and the design speaks volumes about the designer's skill. It's like wearing a piece of art that reflects my passion for both design and fashion."</p><time>Posted on August 18, 2023</time></article>
+        <article class="pdp-review-card"><div class="pdp-review-top"><span class="pdp-stars">★★★★◐</span><span>•••</span></div><h3>Ava H. <i>✓</i></h3><p>"I'm not just wearing a t-shirt; I'm wearing a piece of design philosophy. The intricate details and thoughtful layout of the design make this shirt a conversation starter."</p><time>Posted on August 19, 2023</time></article>
+      </div>
+      <button class="pdp-load-more">Load More Reviews</button>
+    </section>
+
+    <section class="pdp-related">
+      <h2>YOU MIGHT ALSO LIKE</h2>
+      <div class="pdp-related-grid">
+        <article class="pdp-related-card"><img src="images/pic4.png" alt="Polo with contrast trims"><h3>Polo with Contrast Trims</h3><div class="pdp-related-rating">★★★★★ <small>4.0/5</small></div><strong>$212</strong> <del>$242</del> <span class="pdp-mini-discount">-20%</span></article>
+        <article class="pdp-related-card"><img src="images/pic5.png" alt="Gradient graphic T-shirt"><h3>Gradient Graphic T-shirt</h3><div class="pdp-related-rating">★★★★◐ <small>3.5/5</small></div><strong>$145</strong></article>
+        <article class="pdp-related-card"><img src="images/pic6.png" alt="Polo with tipping details"><h3>Polo with Tipping Details</h3><div class="pdp-related-rating">★★★★★ <small>4.5/5</small></div><strong>$180</strong></article>
+        <article class="pdp-related-card"><div class="pdp-image-placeholder">Add product image</div><h3>Black Striped T-shirt</h3><div class="pdp-related-rating">★★★★★ <small>5.0/5</small></div><strong>$120</strong> <del>$150</del> <span class="pdp-mini-discount">-30%</span></article>
+      </div>
+    </section>
+
+    <section class="pdp-newsletter" id="pdp-newsletter">
+      <h2>STAY UPTO DATE ABOUT<br>OUR LATEST OFFERS</h2>
+      <form id="pdp-newsletter-form"><input type="email" placeholder="✉  Enter your email address" required><button type="submit">Subscribe to Newsletter</button></form>
+    </section>
+
+    <footer class="pdp-footer">
+      <div class="pdp-footer-brand"><a class="pdp-logo" href="#">SHOP.CO</a><p>We have clothes that suits your style and which you're proud to wear. From women to men.</p><div class="pdp-socials"><a href="#">𝕏</a><a href="#">f</a><a href="#">◎</a><a href="#">◉</a></div></div>
+      <div><h3>COMPANY</h3><a href="#">About</a><a href="#">Features</a><a href="#">Works</a><a href="#">Career</a></div>
+      <div><h3>HELP</h3><a href="#">Customer Support</a><a href="#">Delivery Details</a><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Policy</a></div>
+      <div><h3>FAQ</h3><a href="#">Account</a><a href="#">Manage Deliveries</a><a href="#">Orders</a><a href="#">Payments</a></div>
+      <div><h3>RESOURCES</h3><a href="#">Free eBooks</a><a href="#">Development Tutorial</a><a href="#">How-to - Blog</a><a href="#">YouTube Playlist</a></div>
+      <div class="pdp-copyright">Shop.co © 2000-2023, All Rights Reserved <span>VISA　 Mastercard　 PayPal　 Apple Pay　 G Pay</span></div>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
