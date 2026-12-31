@@ -1,0 +1,804 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the SHOP.CO casual clothing collection.">
+  <link rel="stylesheet" href="style.css" />
+  <title>SHOP.CO | Casual Collection</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+ 
+</head>
+
+<body>
+
+  <!-- ========================================
+       HEADER
+  ======================================== -->
+
+  <header class="header">
+    <div class="header-container">
+
+      <a href="#" class="logo">SHOP.CO</a>
+
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="#" class="nav-link shop-link">
+          Shop <span class="down-arrow"></span>
+        </a>
+        <a href="#" class="nav-link">On Sale</a>
+        <a href="#" class="nav-link">New Arrivals</a>
+        <a href="#" class="nav-link">Brands</a>
+      </nav>
+
+      <div class="search-container">
+        <span class="search-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+        </span>
+
+        <input
+          type="search"
+          placeholder="Search for products..."
+          aria-label="Search products"
+        >
+      </div>
+
+      <div class="header-icons">
+        <a href="#" class="icon-link" aria-label="Shopping cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 3h2l2.5 12h10l3-9H6"></path>
+            <circle cx="9" cy="19" r="1.5"></circle>
+            <circle cx="17" cy="19" r="1.5"></circle>
+          </svg>
+        </a>
+
+        <a href="#" class="icon-link" aria-label="User account">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="12" cy="9" r="3"></circle>
+            <path d="M6.5 19c1-3 3-4.5 5.5-4.5s4.5 1.5 5.5 4.5"></path>
+          </svg>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <div class="header-line"></div>
+
+  <!-- ========================================
+       MAIN CONTENT
+  ======================================== -->
+
+  <main class="main-container">
+
+    <div class="breadcrumb">
+      <a href="#">Home</a>
+      <span class="breadcrumb-arrow">›</span>
+      <span class="current-page">Casual</span>
+    </div>
+
+    <div class="shop-layout">
+
+      <!-- FILTER SIDEBAR -->
+
+      <aside class="filter-sidebar" aria-label="Product filters">
+
+        <div class="filter-header">
+          <h2>Filters</h2>
+
+          <button class="filter-icon" type="button" aria-label="Filter settings">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h16M4 17h16M8 4v6M16 14v6"></path>
+              <circle cx="8" cy="7" r="1.5"></circle>
+              <circle cx="16" cy="17" r="1.5"></circle>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Categories -->
+
+        <div class="filter-section category-section">
+          <a href="#">T-shirts <span>›</span></a>
+          <a href="#">Shorts <span>›</span></a>
+          <a href="#">Shirts <span>›</span></a>
+          <a href="#">Hoodie <span>›</span></a>
+          <a href="#">Jeans <span>›</span></a>
+        </div>
+
+        <!-- Price -->
+
+        <div class="filter-section">
+
+          <div class="filter-title">
+            <h3>Price</h3>
+            <span class="up-arrow">⌃</span>
+          </div>
+
+          <div class="price-slider">
+            <div class="slider-track"></div>
+            <div class="slider-progress" id="sliderProgress"></div>
+
+            <input
+              type="range"
+              id="minRange"
+              min="50"
+              max="200"
+              value="50"
+              aria-label="Minimum price"
+            >
+
+            <input
+              type="range"
+              id="maxRange"
+              min="50"
+              max="200"
+              value="200"
+              aria-label="Maximum price"
+            >
+          </div>
+
+          <div class="price-values">
+            <span id="minValue">$50</span>
+            <span id="maxValue">$200</span>
+          </div>
+
+        </div>
+
+        <!-- Colors -->
+
+        <div class="filter-section">
+
+          <div class="filter-title">
+            <h3>Colors</h3>
+            <span class="up-arrow">⌃</span>
+          </div>
+
+          <div class="color-options">
+            <button type="button" class="color green" aria-label="Green" aria-pressed="false"></button>
+            <button type="button" class="color red" aria-label="Red" aria-pressed="false"></button>
+            <button type="button" class="color yellow" aria-label="Yellow" aria-pressed="false"></button>
+            <button type="button" class="color orange" aria-label="Orange" aria-pressed="false"></button>
+            <button type="button" class="color cyan" aria-label="Cyan" aria-pressed="false"></button>
+            <button type="button" class="color blue selected" aria-label="Blue" aria-pressed="true"></button>
+            <button type="button" class="color purple" aria-label="Purple" aria-pressed="false"></button>
+            <button type="button" class="color pink" aria-label="Pink" aria-pressed="false"></button>
+            <button type="button" class="color white" aria-label="White" aria-pressed="false"></button>
+            <button type="button" class="color black" aria-label="Black" aria-pressed="false"></button>
+          </div>
+
+        </div>
+
+        <!-- Size -->
+
+        <div class="filter-section">
+
+          <div class="filter-title">
+            <h3>Size</h3>
+            <span class="up-arrow">⌃</span>
+          </div>
+
+          <div class="size-options">
+            <button type="button" aria-pressed="false">XX-Small</button>
+            <button type="button" aria-pressed="false">X-Small</button>
+            <button type="button" aria-pressed="false">Small</button>
+            <button type="button" aria-pressed="false">Medium</button>
+            <button type="button" class="active-size" aria-pressed="true">Large</button>
+            <button type="button" aria-pressed="false">X-Large</button>
+            <button type="button" aria-pressed="false">XX-Large</button>
+            <button type="button" aria-pressed="false">3X-Large</button>
+            <button type="button" aria-pressed="false">4X-Large</button>
+          </div>
+
+        </div>
+
+        <!-- Dress Style -->
+
+        <div class="filter-section">
+
+          <div class="filter-title">
+            <h3>Dress Style</h3>
+            <span class="up-arrow">⌃</span>
+          </div>
+
+          <div class="style-options">
+            <a href="#">Casual <span>›</span></a>
+            <a href="#">Formal <span>›</span></a>
+            <a href="#">Party <span>›</span></a>
+            <a href="#">Gym <span>›</span></a>
+          </div>
+
+        </div>
+
+        <button class="apply-filter" type="button">Apply Filter</button>
+
+      </aside>
+
+      <!-- PRODUCTS SECTION -->
+
+      <section class="products-section">
+
+        <div class="products-header">
+          <h1>Casual</h1>
+
+          <div class="products-info">
+            <span>Showing 1-9 of 100 Products</span>
+
+            <label>
+              Sort by:
+
+              <select aria-label="Sort products">
+                <option>Most Popular</option>
+                <option>Newest</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- PRODUCT GRID -->
+
+        <div class="product-grid">
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=600&fit=crop"
+                alt="Gradient Graphic T-shirt"
+                loading="lazy"
+              >
+            </div>
+            <h2>Gradient Graphic T-shirt</h2>
+            <div class="rating">
+              <span class="stars" style="--rating:3.5">★★★★★</span>
+              <span class="rating-number">3.5<span>/5</span></span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">$145</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1627225924765-552d49cf47ad?w=600&h=600&fit=crop"
+                alt="Polo with Tipping Details"
+                loading="lazy"
+              >
+            </div>
+            <h2>Polo with Tipping Details</h2>
+            <div class="rating">
+              <span class="stars" style="--rating:4.5">★★★★★</span>
+              <span class="rating-number">4.5<span>/5</span></span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">$180</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600&h=600&fit=crop"
+                alt="Black Striped T-shirt"
+                loading="lazy"
+              >
+            </div>
+            <h2>Black Striped T-shirt</h2>
+            <div class="rating">
+              <span class="stars" style="--rating:5">★★★★★</span>
+              <span class="rating-number">5.0<span>/5</span></span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">$120</span>
+              <span class="old-price">$150</span>
+              <span class="discount">-30%</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&h=600&fit=crop"
+                alt="Skinny Fit Jeans"
+                loading="lazy"
+              >
+            </div>
+            <h2>Skinny Fit Jeans</h2>
+            <div class="rating">
+              <span class="stars" style="--rating:3.5">★★★★★</span>
+              <span class="rating-number">3.5<span>/5</span></span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">$240</span>
+              <span class="old-price">$260</span>
+              <span class="discount">-20%</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600&h=600&fit=crop"
+                alt="Checkered Shirt"
+                loading="lazy"
+              >
+            </div>
+            <h2>Checkered Shirt</h2>
+            <div class="rating">
+              <span class="stars" style="--rating:4.5">★★★★★</span>
+              <span class="rating-number">4.5<span>/5</span></span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">$180</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&h=600&fit=crop"
+                alt="Sleeve Striped T-shirt"
+                loading="lazy"
+              >
+            </div>
+            <h2>Sleeve Striped T-shirt</h2>
+            <div class="rating">
+              <span class="stars" style="--rating:4.5">★★★★★</span>
+              <span class="rating-number">4.5<span>/5</span></span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">$130</span>
+              <span class="old-price">$160</span>
+              <span class="discount">-30%</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?w=600&h=600&fit=crop"
+                alt="Vertical Striped Shirt"
+                loading="lazy"
+              >
+            </div>
+            <h2>Vertical Striped Shirt</h2>
+            <div class="rating">
+              <span class="stars" style="--rating:5">★★★★★</span>
+              <span class="rating-number">5.0<span>/5</span></span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">$212</span>
+              <span class="old-price">$232</span>
+              <span class="discount">-20%</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=600&fit=crop"
+                alt="Courage Graphic T-shirt"
+                loading="lazy"
+              >
+            </div>
+            <h2>Courage Graphic T-shirt</h2>
+            <div class="rating">
+              <span class="stars" style="--rating:4">★★★★★</span>
+              <span class="rating-number">4.0<span>/5</span></span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">$145</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=600&h=600&fit=crop"
+                alt="Loose Fit Bermuda Shorts"
+                loading="lazy"
+              >
+            </div>
+            <h2>Loose Fit Bermuda Shorts</h2>
+            <div class="rating">
+              <span class="stars" style="--rating:3">★★★★★</span>
+              <span class="rating-number">3.0<span>/5</span></span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">$80</span>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- PAGINATION -->
+
+        <div class="pagination">
+
+          <button class="pagination-button" type="button">
+            <span>←</span> Previous
+          </button>
+
+          <div class="pagination-pages">
+            <button class="page-number active" type="button" aria-current="page">1</button>
+            <button class="page-number" type="button">2</button>
+            <button class="page-number" type="button">3</button>
+            <span>…</span>
+            <button class="page-number" type="button">8</button>
+            <button class="page-number" type="button">9</button>
+            <button class="page-number" type="button">10</button>
+          </div>
+
+          <button class="pagination-button" type="button">
+            Next <span>→</span>
+          </button>
+
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ========================================
+       NEWSLETTER
+  ======================================== -->
+
+  <section class="newsletter-wrapper">
+    <div class="newsletter">
+
+      <div class="newsletter-heading">
+        <h2>Stay upto date about<br>our latest offers</h2>
+      </div>
+
+      <form class="newsletter-form" id="newsletterForm">
+
+        <input
+          type="email"
+          class="email-input"
+          placeholder="✉  Enter your email address"
+          aria-label="Email address"
+          required
+        >
+
+        <button type="submit" class="subscribe-button">
+          Subscribe to Newsletter
+        </button>
+
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ========================================
+       FOOTER
+  ======================================== -->
+
+  <footer class="footer">
+
+    <div class="footer-container">
+
+      <!-- Brand -->
+
+      <div class="footer-brand">
+        <h2>SHOP.CO</h2>
+
+        <p>
+          We have clothes that suits your style and which you’re proud to wear.
+          From women to men.
+        </p>
+
+        <div class="social-icons">
+          <a href="#" class="social-icon" aria-label="Twitter">t</a>
+          <a href="#" class="social-icon dark" aria-label="Facebook">f</a>
+          <a href="#" class="social-icon" aria-label="Instagram">◎</a>
+          <a href="#" class="social-icon" aria-label="GitHub">◉</a>
+        </div>
+      </div>
+
+      <!-- Company -->
+
+      <div class="footer-column">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Works</a></li>
+          <li><a href="#">Career</a></li>
+        </ul>
+      </div>
+
+      <!-- Help -->
+
+      <div class="footer-column">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="#">Customer Support</a></li>
+          <li><a href="#">Delivery Details</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- FAQ -->
+
+      <div class="footer-column">
+        <h3>FAQ</h3>
+        <ul>
+          <li><a href="#">Account</a></li>
+          <li><a href="#">Manage Deliveries</a></li>
+          <li><a href="#">Orders</a></li>
+          <li><a href="#">Payments</a></li>
+        </ul>
+      </div>
+
+      <!-- Resources -->
+
+      <div class="footer-column">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Free eBooks</a></li>
+          <li><a href="#">Development Tutorial</a></li>
+          <li><a href="#">How to - Blog</a></li>
+          <li><a href="#">Youtube Playlist</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+
+    <div class="footer-bottom">
+
+      <p class="copyright">
+        Shop.co © 2000-2023, All Rights Reserved
+      </p>
+
+      <div class="payment-methods">
+        <span class="payment visa">VISA</span>
+        <span class="payment mastercard">●●</span>
+        <span class="payment paypal">PayPal</span>
+        <span class="payment apple">●Pay</span>
+        <span class="payment google">G Pay</span>
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- ========================================
+       JAVASCRIPT
+  ======================================== -->
+
+  <script>
+    "use strict";
+
+    /* ========================================
+       1. COLOR SELECTION
+    ======================================== */
+
+    const colorButtons = document.querySelectorAll(".color");
+
+    colorButtons.forEach(button => {
+      button.addEventListener("click", () => {
+
+        colorButtons.forEach(color => {
+          color.classList.remove("selected");
+          color.setAttribute("aria-pressed", "false");
+        });
+
+        button.classList.add("selected");
+        button.setAttribute("aria-pressed", "true");
+
+      });
+    });
+
+
+    /* ========================================
+       2. SIZE SELECTION
+    ======================================== */
+
+    const sizeButtons = document.querySelectorAll(".size-options button");
+
+    sizeButtons.forEach(button => {
+      button.addEventListener("click", () => {
+
+        sizeButtons.forEach(size => {
+          size.classList.remove("active-size");
+          size.setAttribute("aria-pressed", "false");
+        });
+
+        button.classList.add("active-size");
+        button.setAttribute("aria-pressed", "true");
+
+      });
+    });
+
+
+    /* ========================================
+       3. PAGINATION ACTIVE STATE
+    ======================================== */
+
+    const pageButtons = document.querySelectorAll(".page-number");
+
+    pageButtons.forEach(button => {
+      button.addEventListener("click", () => {
+
+        pageButtons.forEach(page => {
+          page.classList.remove("active");
+          page.removeAttribute("aria-current");
+        });
+
+        button.classList.add("active");
+        button.setAttribute("aria-current", "page");
+
+      });
+    });
+
+
+    /* ========================================
+       4. COLLAPSIBLE FILTER SECTIONS
+    ======================================== */
+
+    const filterTitles = document.querySelectorAll(".filter-title");
+
+    filterTitles.forEach(title => {
+
+      title.setAttribute("role", "button");
+      title.setAttribute("tabindex", "0");
+      title.setAttribute("aria-expanded", "true");
+
+      function toggleSection() {
+
+        const section = title.nextElementSibling;
+
+        if (!section) return;
+
+        section.classList.toggle("collapsed");
+
+        const isExpanded = !section.classList.contains("collapsed");
+
+        title.classList.toggle("collapsed-title", !isExpanded);
+        title.setAttribute("aria-expanded", String(isExpanded));
+
+      }
+
+      title.addEventListener("click", toggleSection);
+
+      title.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          toggleSection();
+        }
+      });
+
+    });
+
+
+    /* ========================================
+       5. PRICE RANGE SLIDER
+    ======================================== */
+
+    const minRange = document.getElementById("minRange");
+    const maxRange = document.getElementById("maxRange");
+
+    const progress = document.getElementById("sliderProgress");
+
+    const minValue = document.getElementById("minValue");
+    const maxValue = document.getElementById("maxValue");
+
+    const MIN_PRICE = 50;
+    const MAX_PRICE = 200;
+    const MIN_GAP = 10;
+
+    function updateSlider(event) {
+
+      let min = Number(minRange.value);
+      let max = Number(maxRange.value);
+
+      // Keep a minimum gap between the two handles.
+
+      if (max - min < MIN_GAP) {
+
+        if (event && event.target === minRange) {
+          min = max - MIN_GAP;
+          minRange.value = min;
+        } else {
+          max = min + MIN_GAP;
+          maxRange.value = max;
+        }
+
+      }
+
+      const totalRange = MAX_PRICE - MIN_PRICE;
+
+      const leftPosition =
+        ((min - MIN_PRICE) / totalRange) * 100;
+
+      const rightPosition =
+        100 - ((max - MIN_PRICE) / totalRange) * 100;
+
+      progress.style.left = leftPosition + "%";
+      progress.style.right = rightPosition + "%";
+
+      minValue.textContent = "$" + min;
+      maxValue.textContent = "$" + max;
+
+    }
+
+    minRange.addEventListener("input", updateSlider);
+    maxRange.addEventListener("input", updateSlider);
+
+    updateSlider();
+
+
+    /* ========================================
+       6. NEWSLETTER FORM
+    ======================================== */
+
+    const newsletterForm = document.getElementById("newsletterForm");
+
+    newsletterForm.addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      const emailInput = this.querySelector(".email-input");
+      const email = emailInput.value.trim();
+
+      if (!email) {
+        emailInput.focus();
+        return;
+      }
+
+      alert("Thank you for subscribing: " + email);
+
+      this.reset();
+
+    });
+
+
+    /* ========================================
+       7. APPLY FILTER BUTTON
+    ======================================== */
+
+    const applyFilterButton = document.querySelector(".apply-filter");
+
+    applyFilterButton.addEventListener("click", () => {
+
+      const selectedColor = document.querySelector(".color.selected");
+      const selectedSize = document.querySelector(".active-size");
+
+      const minPrice = minRange.value;
+      const maxPrice = maxRange.value;
+
+      const colorName = selectedColor
+        ? selectedColor.getAttribute("aria-label")
+        : "Not selected";
+
+      const sizeName = selectedSize
+        ? selectedSize.textContent.trim()
+        : "Not selected";
+
+      alert(
+        "Your selected filters:\n\n" +
+        "Color: " + colorName + "\n" +
+        "Size: " + sizeName + "\n" +
+        "Price: $" + minPrice + " - $" + maxPrice
+      );
+
+    });
+
+  </script>
+
+</body>
+</html>
